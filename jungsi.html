@@ -125,7 +125,6 @@ body{background:#e8edf2;height:100vh;display:flex;flex-direction:column;overflow
   </div>
   <div style="margin-left:4px;padding:2px 7px;border-radius:3px;background:rgba(255,255,255,.28);color:#fff;font-size:9px;font-weight:700;white-space:nowrap;">정시 ver0.1</div>
 </div>
-<div id="sample-bar">⚠ 지금 보이는 대학·수치는 화면 확인용 <u>가상 샘플 데이터</u>입니다. 실제 입시결과가 아닙니다.</div>
 
 <div id="filters">
   <div class="fgroup">
@@ -182,7 +181,7 @@ let gunFilter='all', hyFilter='all';
 let univSortAsc=true, hakSortAsc=true;
 let naJungIdx=null, naSort='p70';
 
-if (D.univs.length && D.univs.every(u=>u.startsWith('예시대학'))) document.getElementById('sample-bar').style.display='block';
+
 
 const yrCls = yr => 'yc' + Math.min(4, YEARS_DESC.indexOf(yr));
 function fmt(v, dec=2){ if(v===null||v===undefined||(typeof v==='number'&&isNaN(v))) return '-'; return typeof v==='number'? v.toFixed(dec) : v; }
